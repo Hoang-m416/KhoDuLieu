@@ -1,0 +1,89 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>SSAS_Demo_Olap</Database>
+    <Server>DESKTOP-0T27AB1\HN2205</Server>
+    <ConnectionString>Data Source=DESKTOP-0T27AB1\HN2205;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>Default</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>p/d1jkozwjRq7u2eN/KImYU+Db4=20/04/2025 11:27:48 PM20/04/2025 11:27:48 PM</TimeStamp>
+        <ID>
+          <String>Bao Cao Cuoi Ky DW</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>5R33DbB2Fx5E1K8OS1zjracnBJQ=20/04/2025 11:29:02 PM20/04/2025 11:29:02 PM</TimeStamp>
+        <ID>
+          <String>Bao Cao Cuoi Ky DW</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>rSwiqsUb1e7ASbNm79UfmmhonjY=21/04/2025 12:52:59 AM20/04/2025 11:32:20 PM</TimeStamp>
+        <ID>
+          <String>Dim Location</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>TF16ZyNQ0gLnWYjJSClMpBhxMVQ=21/04/2025 12:36:32 AM20/04/2025 11:32:20 PM</TimeStamp>
+        <ID>
+          <String>Dim Date</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>OdMWANxP4NLWORAzVzYRSZBzreQ=20/04/2025 11:46:58 PM20/04/2025 11:32:20 PM</TimeStamp>
+        <ID>
+          <String>Dim Customer</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>R7nOZ+WLig5Wgd5I031EhDuQP1I=21/04/2025 9:55:52 AM20/04/2025 11:32:20 PM</TimeStamp>
+        <ID>
+          <String>Dim Product</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>2CR5ZaTNd5sm/OJA3WoM01pG+6o=20/04/2025 11:32:21 PM20/04/2025 11:32:20 PM</TimeStamp>
+        <ID>
+          <String>Fact Sale</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>lloyZcGSO3EfTuXcoCHzCBO5DDo=21/04/2025 3:05:53 AM20/04/2025 11:32:20 PMOfav7b7XfG+2O4dROMmocGwxHd8=20/04/2025 11:32:20 PM20/04/2025 11:32:20 PM</TimeStamp>
+        <ID>
+          <String>Bao Cao Cuoi Ky DW</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>lWGDFqRhkrZXHngZLtHDPRfI8wo=20/04/2025 11:14:47 PM20/04/2025 11:14:46 PM</TimeStamp>
+      <ID>
+        <String>SSAS_Demo_Olap</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2025-04-21T02:56:00.653333Z</LastDeployed>
+</DeploymentSnapshot>

@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\M S I\\source\\repos\\SSRS_baocaocuoiki_DW\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FECF747F-AAC5-4964-A8EF-172DC3DC5792}|SSRS_baocaocuoiki_DW.rptproj|C:\\Users\\M S I\\source\\repos\\SSRS_baocaocuoiki_DW\\Report4.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}",
+      "RelativeMoniker": "D:0:0:{FECF747F-AAC5-4964-A8EF-172DC3DC5792}|SSRS_baocaocuoiki_DW.rptproj|solutionrelative:Report4.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FECF747F-AAC5-4964-A8EF-172DC3DC5792}|SSRS_baocaocuoiki_DW.rptproj|C:\\Users\\M S I\\source\\repos\\SSRS_baocaocuoiki_DW\\Report3.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}",
+      "RelativeMoniker": "D:0:0:{FECF747F-AAC5-4964-A8EF-172DC3DC5792}|SSRS_baocaocuoiki_DW.rptproj|solutionrelative:Report3.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FECF747F-AAC5-4964-A8EF-172DC3DC5792}|SSRS_baocaocuoiki_DW.rptproj|C:\\Users\\M S I\\source\\repos\\SSRS_baocaocuoiki_DW\\Report1.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}",
+      "RelativeMoniker": "D:0:0:{FECF747F-AAC5-4964-A8EF-172DC3DC5792}|SSRS_baocaocuoiki_DW.rptproj|solutionrelative:Report1.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FECF747F-AAC5-4964-A8EF-172DC3DC5792}|SSRS_baocaocuoiki_DW.rptproj|C:\\Users\\M S I\\source\\repos\\SSRS_baocaocuoiki_DW\\Report2.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}",
+      "RelativeMoniker": "D:0:0:{FECF747F-AAC5-4964-A8EF-172DC3DC5792}|SSRS_baocaocuoiki_DW.rptproj|solutionrelative:Report2.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Report4.rdl [Design]",
+              "DocumentMoniker": "C:\\Users\\M S I\\source\\repos\\SSRS_baocaocuoiki_DW\\Report4.rdl",
+              "RelativeDocumentMoniker": "Report4.rdl",
+              "ToolTip": "C:\\Users\\M S I\\source\\repos\\SSRS_baocaocuoiki_DW\\Report4.rdl [Design]",
+              "RelativeToolTip": "Report4.rdl [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-04-22T14:21:10.279Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Report3.rdl [Design]",
+              "DocumentMoniker": "C:\\Users\\M S I\\source\\repos\\SSRS_baocaocuoiki_DW\\Report3.rdl",
+              "RelativeDocumentMoniker": "Report3.rdl",
+              "ToolTip": "C:\\Users\\M S I\\source\\repos\\SSRS_baocaocuoiki_DW\\Report3.rdl [Design]",
+              "RelativeToolTip": "Report3.rdl [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-04-21T09:51:12.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Report2.rdl [Design]",
+              "DocumentMoniker": "C:\\Users\\M S I\\source\\repos\\SSRS_baocaocuoiki_DW\\Report2.rdl",
+              "RelativeDocumentMoniker": "Report2.rdl",
+              "ToolTip": "C:\\Users\\M S I\\source\\repos\\SSRS_baocaocuoiki_DW\\Report2.rdl [Design]",
+              "RelativeToolTip": "Report2.rdl [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-04-21T09:20:36.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Report1.rdl [Design]",
+              "DocumentMoniker": "C:\\Users\\M S I\\source\\repos\\SSRS_baocaocuoiki_DW\\Report1.rdl",
+              "RelativeDocumentMoniker": "Report1.rdl",
+              "ToolTip": "C:\\Users\\M S I\\source\\repos\\SSRS_baocaocuoiki_DW\\Report1.rdl [Design]",
+              "RelativeToolTip": "Report1.rdl [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-04-21T08:01:04.612Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

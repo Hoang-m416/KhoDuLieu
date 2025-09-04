@@ -1,0 +1,100 @@
+--1. Tổng doanh thu theo từng năm => Xem tổng doanh thu từng năm.
+SELECT
+[Dim Date]. [Year].[Year].Members ON ROWS,
+[Measures]. [Sales] ON COLUMNS
+FROM [Bao Cao Cuoi Ky DW];
+
+--2. Tổng lợi nhuận theo phân khúc khách hàng
+SELECT 
+    [Dim Customer].[Segment].[Segment].Members ON ROWS,
+    [Measures].[Profit] ON COLUMNS
+FROM [Bao Cao Cuoi Ky DW];
+
+--3. Top 5 sản phẩm có doanh thu cao nhất
+SELECT 
+    TOPCOUNT(
+        [Dim Product].[Product Name].[Product Name].Members, 
+        5, 
+        [Measures].[Sales]
+    ) ON ROWS,
+    [Measures].[Sales] ON COLUMNS
+FROM [Bao Cao Cuoi Ky DW];
+
+--4. Doanh thu theo khu vực (Region)
+SELECT 
+    [Dim Location].[Region].[Region].Members ON ROWS,
+    [Measures].[Sales] ON COLUMNS
+FROM [Bao Cao Cuoi Ky DW];
+
+--5.Tổng số lượng sản phẩm bán ra theo tháng
+SELECT 
+    [Dim Date].[Month].[Month].Members ON ROWS,
+    [Measures].[Quantity] ON COLUMNS
+FROM [Bao Cao Cuoi Ky DW];
+
+
+--6. Lợi nhuận theo từng thành phố
+SELECT 
+    [Dim Location].[City].[City].Members ON ROWS,
+    [Measures].[Profit] ON COLUMNS
+FROM [Bao Cao Cuoi Ky DW];
+
+--7. So sánh doanh thu theo năm và quý
+SELECT 
+    CROSSJOIN(
+        [Dim Date].[Year].[Year].Members,
+        [Dim Date].[Quarter].[Quarter].Members
+    ) ON ROWS,
+    [Measures].[Sales] ON COLUMNS
+FROM [Bao Cao Cuoi Ky DW];
+
+--8. Doanh thu theo từng loại sản phẩm (Category)
+SELECT 
+    [Dim Product].[Category].[Category].Members ON ROWS,
+    [Measures].[Sales] ON COLUMNS
+FROM [Bao Cao Cuoi Ky DW];
+
+--9. Mức chiết khấu trung bình theo phân khúc khách hàng
+WITH 
+MEMBER [Measures].[Average Discount] AS
+    AVG(
+        [Dim Customer].[Customer ID].[Customer ID].Members,
+        [Measures].[Discount]
+    )
+SELECT 
+    [Dim Customer].[Segment].[Segment].Members ON ROWS,
+    [Measures].[Average Discount] ON COLUMNS
+FROM [Bao Cao Cuoi Ky DW];
+
+--10. Top 3 thành phố mang lại lợi nhuận cao nhất
+SELECT 
+    TOPCOUNT(
+        [Dim Location].[City].[City].Members,
+        3,
+        [Measures].[Profit]
+    ) ON ROWS,
+    [Measures].[Profit] ON COLUMNS
+FROM [Bao Cao Cuoi Ky DW];
+
+--11. Top 5 khách hàng theo Doanh số cho mỗi Danh mục trong năm 2014
+SELECT 
+{[Measures]. [Sales]} ON COLUMNS, 
+{ 
+TOPCOUNT ( 
+[Dim Customer]. [Customer Name]. [Customer Name]. MEMBERS, 
+5, 
+[Measures]. [Sales] )* [Dim Product]. [Category]. [Category].MEMBERS *
+[Dim Date]. [Year].& [2014] } ON ROWS 
+FROM [Bao Cao Cuoi Ky DW];
+
+--12. Xu hướng doanh số Danh mục theo Phân khúc khách hàng qua thời gian
+SELECT
+    NON EMPTY {[Measures].[Sales]} ON COLUMNS,
+    NON EMPTY {[Dim Customer].[Segment].[Segment].MEMBERS *
+[Dim Product].[Category].&[Technology]* 
+[Dim Date].[Year].[Year]
+} ON ROWS
+FROM [Bao Cao Cuoi Ky DW];
+
+
+

@@ -1,0 +1,48 @@
+CREATE TABLE [Dim_Date] (
+    [Date_Key] date PRIMARY KEY,
+    [Day] int,
+    [Month] int,
+    [Year] int,
+    [Quarter] int,
+)
+
+
+CREATE TABLE [Dim_Product] (
+    [Product_ID] varchar(255) PRIMARY KEY,
+    [Category] varchar(255),
+    [Sub-Category] varchar(255),
+    [Product_Name] varchar(255),
+)
+
+
+CREATE TABLE [Dim_Location] (
+    [City] nvarchar(255),
+    [State] nvarchar(255),
+    [Postal_Code] int PRIMARY KEY,
+    [Region] nvarchar(255),
+)
+
+
+CREATE TABLE [Dim_Customer] (
+    [Customer_ID] varchar(255) PRIMARY KEY,
+    [Customer_Name] varchar(255),
+    [Segment] varchar(255),
+)
+
+
+CREATE TABLE [Fact_Sale] (
+    [Sales_ID] int PRIMARY KEY,
+    [Order_ID] varchar(255),
+    [Date_Key] date,
+    [Customer_ID] varchar(255),
+    [Postal_Code] int,
+    [Product_ID] varchar(255),
+    [Sales] float,
+    [Quantity] int,
+    [Discount] decimal(28,4),
+    [Profit] decimal(28,4),
+FOREIGN KEY (Customer_ID) REFERENCES Dim_Customer(Customer_ID),
+FOREIGN KEY (Product_ID) REFERENCES Dim_Product(Product_ID),
+FOREIGN KEY (Postal_Code) REFERENCES Dim_Location(Postal_Code),
+FOREIGN KEY (Date_Key) REFERENCES Dim_Date(Date_Key)
+)

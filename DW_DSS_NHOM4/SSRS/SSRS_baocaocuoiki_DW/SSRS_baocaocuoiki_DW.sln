@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F14B399A-7131-4C87-9E4B-1186C45EF12D}") = "SSRS_baocaocuoiki_DW", "SSRS_baocaocuoiki_DW.rptproj", "{FECF747F-AAC5-4964-A8EF-172DC3DC5792}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Default = Debug|Default
+		DebugLocal|Default = DebugLocal|Default
+		Release|Default = Release|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FECF747F-AAC5-4964-A8EF-172DC3DC5792}.Debug|Default.ActiveCfg = Debug
+		{FECF747F-AAC5-4964-A8EF-172DC3DC5792}.Debug|Default.Build.0 = Debug
+		{FECF747F-AAC5-4964-A8EF-172DC3DC5792}.Debug|Default.Deploy.0 = Debug
+		{FECF747F-AAC5-4964-A8EF-172DC3DC5792}.DebugLocal|Default.ActiveCfg = DebugLocal
+		{FECF747F-AAC5-4964-A8EF-172DC3DC5792}.DebugLocal|Default.Build.0 = DebugLocal
+		{FECF747F-AAC5-4964-A8EF-172DC3DC5792}.Release|Default.ActiveCfg = Release
+		{FECF747F-AAC5-4964-A8EF-172DC3DC5792}.Release|Default.Build.0 = Release
+		{FECF747F-AAC5-4964-A8EF-172DC3DC5792}.Release|Default.Deploy.0 = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2ED8BE64-04B9-4DC9-B46D-71E983D6F43C}
+	EndGlobalSection
+EndGlobal
